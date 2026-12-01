@@ -1,0 +1,26 @@
+{
+    "defect_a": {
+        "cls_gate": 0.2,
+        "pixel_thr": 0.6,
+        "min_area": 100,
+        "hi_thr": 1.01
+    },
+    "defect_b": {
+        "cls_gate": 0.0,
+        "pixel_thr": 0.55,
+        "min_area": 100,
+        "hi_thr": 1.01
+    },
+    "defect_c": {
+        "cls_gate": 0.15,
+        "pixel_thr": 0.4,
+        "min_area": 100,
+        "hi_thr": 0.95
+    },
+    "defect_d": {
+        "cls_gate": 0.0,
+        "pixel_thr": 0.45,
+        "min_area": 250,
+        "hi_thr": 1.01
+    }
+}
